@@ -1,0 +1,1 @@
+int verifica_ultimo_digito(int a, int b);
